@@ -1,60 +1,467 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Home</title>
-    <script src="behavior/interactive.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="presentation/index.css" media="screen" />
+
+    <title>Bernardo Flores | Engineering Portfolio</title>
+
+    <meta name="description"
+          content="Professional portfolio showcasing cybersecurity engineering,
+          software development, academic projects, and professional experience.">
+
+    <link rel="stylesheet" href="presentation/index.css">
+<!-- Earned Certifications -->
+<section class="certifications-section">
+
+    <div class="section-heading">
+        <p class="eyebrow">01 / PROFESSIONAL CREDENTIALS</p>
+        <h2>Earned Certifications</h2>
+
+        <p>
+            Professional cybersecurity certifications demonstrating
+            knowledge across security fundamentals, threat detection,
+            vulnerability analysis, and penetration testing.
+        </p>
+    </div>
+
+    <div class="featured-grid">
+
+        <article class="featured-card certification-card">
+
+            <div class="card-icon">01</div>
+
+            <h3>CompTIA PenTest+ CE</h3>
+
+            <p>
+                Demonstrates knowledge of penetration testing
+                methodologies, vulnerability identification,
+                exploitation concepts, and assessment reporting.
+            </p>
+
+            <div class="certification-details">
+                <p><strong>Issued:</strong> July 2026</p>
+                <p><strong>Expires:</strong> July 2029</p>
+                <span class="certification-badge">EARNED</span>
+            </div>
+
+        </article>
+
+
+        <article class="featured-card certification-card">
+
+            <div class="card-icon">02</div>
+
+            <h3>CompTIA CySA+ CE</h3>
+
+            <p>
+                Demonstrates knowledge of security analytics,
+                threat detection, vulnerability management,
+                incident response, and security operations.
+            </p>
+
+            <div class="certification-details">
+                <p><strong>Issued:</strong> February 2026</p>
+                <p><strong>Expires:</strong> February 2032</p>
+                <span class="certification-badge">EARNED</span>
+            </div>
+
+        </article>
+
+
+        <article class="featured-card certification-card">
+
+            <div class="card-icon">03</div>
+
+            <h3>CompTIA Security+ CE</h3>
+
+            <p>
+                Establishes foundational knowledge of cybersecurity
+                principles, security architecture, threats,
+                risk management, and security operations.
+            </p>
+
+            <div class="certification-details">
+                <p><strong>Issued:</strong> March 2024</p>
+                <p><strong>Expires:</strong> February 2032</p>
+                <span class="certification-badge">EARNED</span>
+            </div>
+
+        </article>
+
+
+        <article class="featured-card certification-card">
+
+            <div class="card-icon">04</div>
+
+            <h3>ISC2 Certified in Cybersecurity (CC)</h3>
+
+            <p>
+                Demonstrates foundational cybersecurity knowledge
+                across security principles, business continuity,
+                access controls, network security, and security
+                operations.
+            </p>
+
+            <div class="certification-details">
+                <p><strong>Issued:</strong> December 2025</p>
+                <p><strong>Expires:</strong> December 2027</p>
+                <span class="certification-badge">EARNED</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+    <script src="behavior/interactive.js" defer></script>
 </head>
 
 <body>
-    <div id="container">
-        <header>
-            <table>
-                <tr class="column-spaces">
-                    <td colspan="4"><h1>Welcome</h1></td>
-                </tr>
-                <tr class="column-spaces">
-                    <td><a href="https://abstractbern.github.io/bernardo_flores/content/about_me.html">About Me</a></td>
-                    <td><a href="https://abstractbern.github.io/bernardo_flores/content/courses.html">Courses</a></td>
-                    <td><a href="https://abstractbern.github.io/bernardo_flores/content/school_projects.html">School Projects</a></td>
-                    <td><a href="https://abstractbern.github.io/bernardo_flores/content/work_experience.html">Industry Experience</a></td>
-                </tr>
-            </table>
-        </header>
-        <table id="content">
-            <tr>
-                <td class="picture">Picture Gallery</td>
-                <td class="center-piece">
-                    <article class="front-article">
-                        <h2>Thanks for stopping by!</h2>
-                        <p>This is a website supported by GitHub Pages.</p>
-                        <p>Through this website, I give you a glimpse of who I am, and the coursework
-                            I have done through my academic career. From a perspective with experience, 
-                            it is quite clear that I have very little to present but much to learn!
-                        </p>
-                    </article>
-                </td>
-                <td class="picture">Picture Gallery</td>
-            </tr>
-        </table>
-        <footer>
-            <table>
-                <tr class="column-spaces">
-                    <td><a href="https://www.linkedin.com/in/bernardo-flores-06a2b2149">LinkedIn</a></td>
-                    <td><a href="https://github.com/AbstractBern">GitHub</a></td>
-                    <td><a href="mailto:floresbernardo777@gmail.com">Email Me</a></td>
-                </tr>
-                <tr class="column-spaces">
-                    <td colspan="4">
-                       Powered by AbstractBern
-                    </td>
-                </tr>
-            </table>
-        </footer>
-    </div>
-</body>
 
+    <canvas id="matrix-rain" aria-hidden="true"></canvas>
+
+    <div id="container">
+        <!-- Your existing website -->
+
+        <div id="container">
+
+            <!-- Header and Navigation -->
+            <header class="site-header">
+
+                <a class="site-logo" href="index.html">
+                    BF<span>.</span>
+                </a>
+
+                <nav class="main-navigation">
+                    <a href="index.html">Home</a>
+                    <a href="content/projects.html">Projects</a>
+                    <!-- Education
+                    <a href="content/education.html">Education</a> -->
+                    <a href="content/academics.html">Academics</a>
+                    <a href="content/certifications.html">Certifications</a>
+                </nav>
+
+            </header>
+
+            <main>
+
+                <!-- Hero Section -->
+
+                <section class="hero">
+
+                    <div class="hero-layout">
+
+                        <!-- LEFT SIDE -->
+                        <div class="hero-content">
+
+                            <p class="eyebrow">
+                                CYBERSECURITY & SOFTWARE ENGINEERING
+                            </p>
+
+                            <h1>
+                                Bernardo Flores.
+                                <span>Cybersecurity Engineer.</span>
+                            </h1>
+
+                            <p class="hero-description">
+                                Engineering the intersection of software and security.
+                            </p>
+
+                            <div class="hero-actions">
+                                <a href="content/projects.html"
+                                   class="button primary-button">
+                                    Explore Projects
+                                </a>
+
+                                <a href="content/resume.html"
+                                   class="button secondary-button">
+                                    View Resume
+                                </a>
+                            </div>
+
+                        </div>
+
+                        <!-- RIGHT SIDE -->
+                        <div class="hero-profile">
+
+                            <img src="images/cyberpunk_misfit.png"
+                                 alt="Portrait of Bernardo Flores">
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- About Me -->
+                <section class="intro-section">
+
+                    <div class="section-heading">
+
+                        <p class="eyebrow">ABOUT ME</p>
+
+                        <h2>Engineering Through Different Perspectives</h2>
+
+                    </div>
+
+                    <p>
+                        My interest in technology began with programming
+                        and computer science. I started my college
+                        education at Austin Community College, where
+                        I developed a foundation in Python, C++, and
+                        Data Structures before transferring to the
+                        University of Texas at San Antonio to pursue
+                        a degree in Computer Science.
+                    </p>
+
+                    <p>
+                        Building upon that foundation, I pursued graduate
+                        education in Cybersecurity and Information
+                        Assurance to expand my understanding of system
+                        security, security assessment methodologies,
+                        and cybersecurity engineering.
+                    </p>
+
+                    <p>
+                        I am interested in understanding how systems
+                        are designed, developed, secured, and maintained.
+                        My professional and academic experiences continue
+                        to shape my interests in application security,
+                        vulnerability assessment, penetration testing,
+                        and software engineering.
+                    </p>
+
+                </section>
+
+                <!-- Professional Experience -->
+                <section class="experience-section">
+
+                    <div class="section-heading">
+
+                        <p class="eyebrow">PROFESSIONAL BACKGROUND</p>
+
+                        <h2>Industry Experience</h2>
+
+                        <p>
+                            My professional development and experience
+                            working within the defense industry.
+                        </p>
+
+                    </div>
+
+                    <article class="experience-card">
+
+                        <h3>Cybersecurity Engineer II</h3>
+
+                        <p class="experience-company">
+                            Defense Sector
+                        </p>
+
+                        <p class="experience-date">
+                            April 2023 – Present
+                        </p>
+
+                        <p>
+                            Supporting cybersecurity engineering
+                            activities for defense-sector information
+                            systems, including security assessments,
+                            security configuration standards,
+                            vulnerability assessment activities,
+                            and compliance with established
+                            cybersecurity frameworks.
+                        </p>
+
+                        <a href="content/resume.html">
+                            View Professional Experience →
+                        </a>
+
+                    </article>
+
+                </section>
+
+                <!-- Featured Areas -->
+                <section class="featured-section">
+
+                    <div class="section-heading">
+
+                        <p class="eyebrow">PORTFOLIO</p>
+
+                        <h2>Explore My Work</h2>
+
+                        <p>
+                            Selected projects and work demonstrating
+                            my academic and technical development.
+                        </p>
+
+                    </div>
+
+                    <div class="featured-grid">
+
+                        <article class="featured-card">
+
+                            <div class="card-icon">01</div>
+
+                            <h3>Cybersecurity Engineering</h3>
+
+                            <p>
+                                Security assessments, security
+                                frameworks, configuration standards,
+                                and cybersecurity engineering projects.
+                            </p>
+
+                            <a href="content/projects.html#cybersecurity">
+                                Explore Projects →
+                            </a>
+
+                        </article>
+
+                        <article class="featured-card">
+
+                            <div class="card-icon">02</div>
+
+                            <h3>Software Engineering</h3>
+
+                            <p>
+                                Programming, application development,
+                                software design, and projects from
+                                my computer science background.
+                            </p>
+
+                            <a href="https://github.com/AbstractBern/SchoolPortfolio">
+                                Explore Projects →
+                            </a>
+
+                        </article>
+
+                        <article class="featured-card">
+
+                            <div class="card-icon">03</div>
+
+                            <h3>Research & Case Studies</h3>
+
+                            <p>
+                                Research, technical analysis,
+                                cybersecurity concepts, and
+                                engineering case studies.
+                            </p>
+
+                            <a href="content/projects.html#research">
+                                Explore Research →
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+                <!-- Education Overview -->
+                <section class="education-section">
+
+                    <div class="section-heading">
+
+                        <p class="eyebrow">ACADEMIC BACKGROUND</p>
+
+                        <h2>Education</h2>
+
+                    </div>
+
+                    <div class="education-grid">
+
+                        <article class="education-item">
+
+                            <h3>Master of Science</h3>
+
+                            <p>
+                                Cybersecurity and Information Assurance
+                            </p>
+
+                            <a href="content/education.html#masters">
+                                Graduate Program Overview →
+                            </a>
+
+                        </article>
+
+                        <article class="education-item">
+
+                            <h3>Bachelor of Science</h3>
+
+                            <p>
+                                Computer Science
+                            </p>
+
+                            <a href="content/education.html#bachelors">
+                                Undergraduate Program Overview →
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+                <!-- Contact -->
+                <section class="contact-section" id="contact">
+
+                    <div class="section-heading">
+
+                        <p class="eyebrow">GET IN TOUCH</p>
+
+                        <h2>Contact</h2>
+
+                        <p>
+                            Connect with me to discuss engineering,
+                            technology, and professional opportunities.
+                        </p>
+
+                    </div>
+
+                    <div class="contact-links">
+
+                        <a href="mailto:floresbernardo777@gmail.com">
+                            Email Me
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/bernardo-flores-06a2b2149"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+
+                        <a href="https://github.com/AbstractBern"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <!-- Footer -->
+            <footer class="site-footer">
+
+                <div class="footer-content">
+
+                    <p>Bernardo Flores</p>
+
+                    <p class="copyright">
+                        © 2026 Bernardo Flores. All rights reserved.
+                    </p>
+
+                </div>
+
+            </footer>
+
+        </div>
+
+</body>
 </html>
