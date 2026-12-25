@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Graduate Studies | Bernardo Flores</title>
+
+    <meta name="description"
+          content="Graduate cybersecurity coursework, technical competencies, and applied studies at Western Governors University.">
+
+    <link rel="stylesheet" href="../presentation/index.css">
+    <script src="../behavior/interactive.js" defer></script>
+
+    <style>
+        .graduate-overview {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 45px 8%;
+        }
+
+        .degree-card {
+            margin-top: 25px;
+            padding: 28px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+        }
+
+            .degree-card h3 {
+                color: var(--accent);
+                margin: 0 0 12px;
+            }
+
+            .degree-card p {
+                color: var(--text-muted);
+                line-height: 1.7;
+            }
+
+        .progress-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .progress-card {
+            padding: 22px;
+            text-align: center;
+            background: var(--surface);
+            border: 1px solid var(--border);
+        }
+
+            .progress-card h3 {
+                margin: 0 0 8px;
+                color: var(--accent);
+                font: bold 36px Consolas, monospace;
+            }
+
+            .progress-card p {
+                margin: 0;
+                color: var(--text-muted);
+                font: 10px Consolas, monospace;
+                letter-spacing: 1px;
+            }
+
+        .term-summary {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 16px 0 24px;
+        }
+
+            .term-summary span {
+                padding: 7px 10px;
+                color: var(--accent);
+                border: 1px solid var(--border);
+                font: 10px Consolas, monospace;
+                letter-spacing: 1px;
+            }
+
+        .course-code {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: var(--accent);
+            font: bold 12px Consolas, monospace;
+            letter-spacing: 1.5px;
+        }
+
+        .graduate-course {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .course-date {
+            margin-top: auto !important;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+            color: var(--accent) !important;
+            font: 11px Consolas, monospace !important;
+            letter-spacing: .5px;
+        }
+
+        .capstone-card {
+            border-color: var(--accent);
+        }
+
+        .capstone-description {
+            margin-top: 28px;
+            padding: 25px;
+            background: var(--surface);
+            border-left: 3px solid var(--accent);
+        }
+
+            .capstone-description h3 {
+                color: var(--accent);
+                margin: 8px 0 14px;
+            }
+
+            .capstone-description p {
+                color: var(--text-muted);
+                line-height: 1.7;
+            }
+
+        @media (max-width: 700px) {
+            .progress-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .term-summary {
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="container">
+
+        <!-- HEADER AND NAVIGATION -->
+        <header class="site-header">
+
+            <a class="site-logo" href="../index.html">
+                BF<span>.</span>
+            </a>
+
+            <nav class="main-navigation">
+                <a href="../index.html">Home</a>
+                <a href="undergrad.html">Undergraduate Courses</a>
+                <a href="grad.html">Graduate Courses</a>
+                <a href="certifications.html">Certifications</a>
+            </nav>
+
+        </header>
+
+
+        <!-- HERO -->
+        <section class="hero graduate-hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">ACADEMIC BACKGROUND // 02</p>
+
+                <h1>Graduate <span>Studies</span></h1>
+
+                <p class="hero-description">
+                    A record of graduate-level cybersecurity studies,
+                    technical disciplines, and applied engineering concepts
+                    developed through Western Governors University.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="undergrad.html" class="button secondary-button">
+                        Undergraduate Studies
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEGREE OVERVIEW -->
+        <section class="graduate-overview">
+
+            <div class="section-heading">
+                <p class="eyebrow">01 // DEGREE OVERVIEW</p>
+                <h2>Cybersecurity & Information Assurance</h2>
+            </div>
+
+            <div class="degree-card">
+
+                <h3>Master of Science</h3>
+
+                <p>Western Governors University (WGU)</p>
+
+                <p>
+                    Graduate studies focused on cybersecurity architecture,
+                    secure software development, network security, cloud
+                    security, penetration testing, security operations,
+                    governance, risk management, and cybersecurity leadership.
+                </p>
+
+            </div>
+
+            <div class="progress-grid">
+
+                <div class="progress-card">
+                    <h3>10</h3>
+                    <p>COURSES COMPLETED</p>
+                </div>
+
+                <div class="progress-card">
+                    <h3>34</h3>
+                    <p>COMPLETED COMPETENCY UNITS</p>
+                </div>
+
+                <div class="progress-card">
+                    <h3>3</h3>
+                    <p>ACADEMIC TERMS</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GRADUATE COURSEWORK -->
+        <section class="academic-section coursework-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">02 // COURSE DATABASE</p>
+                <h2>Graduate Cybersecurity Coursework</h2>
+                <p>
+                    Completed graduate coursework organized by academic term.
+                </p>
+            </div>
+
+
+            <!-- TERM 1 -->
+            <div class="academic-year">
+
+                <div class="year-heading">
+                    <h2>TERM 01</h2>
+                    <p>CYBERSECURITY FOUNDATIONS</p>
+
+                    <div class="term-summary">
+                        <span>5 COURSES</span>
+                        <span>14 COMPETENCY UNITS</span>
+                        <span>SEPT 2025 – MAR 2026</span>
+                    </div>
+                </div>
+
+                <div class="course-grid">
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D481</span>
+                        <h4>Security Foundations</h4>
+                        <p>
+                            Examined foundational cybersecurity principles,
+                            networking concepts, security methodologies,
+                            risk assessment, and the implementation of
+                            organizational security practices.
+                        </p>
+                        <div class="course-date">PASSED: NOVEMBER 18, 2025</div>
+                    </article>
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D482</span>
+                        <h4>Secure Network Design</h4>
+                        <p>
+                            Explored secure network architectures, network
+                            segmentation, device configuration, wired and
+                            wireless security, vulnerability analysis, and
+                            network risk mitigation.
+                        </p>
+                        <div class="course-date">PASSED: DECEMBER 22, 2025</div>
+                    </article>
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D487</span>
+                        <h4>Secure Software Design</h4>
+                        <p>
+                            Studied secure software development throughout
+                            the software development lifecycle, including
+                            application security requirements, security
+                            testing, defense-in-depth, Agile, and DevSecOps.
+                        </p>
+                        <div class="course-date">PASSED: JANUARY 3, 2026</div>
+                    </article>
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D483</span>
+                        <h4>Security Operations</h4>
+                        <p>
+                            Focused on security monitoring, threat detection,
+                            incident response, threat intelligence, digital
+                            forensics, security testing, and operational
+                            risk mitigation.
+                        </p>
+                        <div class="course-date">PASSED: MARCH 5, 2026</div>
+                    </article>
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D486</span>
+                        <h4>Governance, Risk, and Compliance</h4>
+                        <p>
+                            Examined organizational governance, cybersecurity
+                            policies, risk management, regulatory requirements,
+                            compliance practices, and security responsibilities.
+                        </p>
+                        <div class="course-date">PASSED: MARCH 13, 2026</div>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- TERM 2 -->
+            <div class="academic-year">
+
+                <div class="year-heading">
+                    <h2>TERM 02</h2>
+                    <p>ADVANCED SECURITY ENGINEERING</p>
+
+                    <div class="term-summary">
+                        <span>3 COURSES</span>
+                        <span>12 COMPETENCY UNITS</span>
+                        <span>APR 2026 – SEPT 2026</span>
+                    </div>
+                </div>
+
+                <div class="course-grid">
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D485</span>
+                        <h4>Cloud Security</h4>
+                        <p>
+                            Covered cloud architecture, service and deployment
+                            models, cloud security controls, identity and access
+                            management, auditing, monitoring, and threat mitigation.
+                        </p>
+                        <div class="course-date">PASSED: MAY 11, 2026</div>
+                    </article>
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D484</span>
+                        <h4>Penetration Testing</h4>
+                        <p>
+                            Studied penetration testing methodologies, assessment
+                            planning, reconnaissance, vulnerability identification,
+                            exploitation concepts, and technical reporting.
+                        </p>
+                        <div class="course-date">PASSED: JULY 9, 2026</div>
+                    </article>
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D488</span>
+                        <h4>Cybersecurity Architecture and Engineering</h4>
+                        <p>
+                            Explored enterprise security architecture, data
+                            protection, network architecture, cloud and
+                            virtualization security, security controls, and
+                            risk mitigation strategies.
+                        </p>
+                        <div class="course-date">PASSED: SEPTEMBER 18, 2026</div>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- TERM 3 -->
+            <div class="academic-year">
+
+                <div class="year-heading">
+                    <h2>TERM 03</h2>
+                    <p>CYBERSECURITY LEADERSHIP & CAPSTONE</p>
+
+                    <div class="term-summary">
+                        <span>2 COURSES</span>
+                        <span>8 COMPETENCY UNITS</span>
+                        <span>OCT 2026 – DEC 2026</span>
+                    </div>
+                </div>
+
+                <div class="course-grid">
+
+                    <article class="course-card graduate-course">
+                        <span class="course-code">D489</span>
+                        <h4>Cybersecurity Management</h4>
+                        <p>
+                            Examined cybersecurity program management,
+                            organizational security policies, governance,
+                            risk strategy, regulatory compliance, and
+                            the development of security standards and procedures.
+                        </p>
+                        <div class="course-date">PASSED: NOVEMBER 9, 2026</div>
+                    </article>
+
+                    <article class="course-card graduate-course capstone-card">
+                        <span class="course-code">D490</span>
+                        <h4>Cybersecurity Graduate Capstone</h4>
+                        <p>
+                            Integrated graduate cybersecurity competencies
+                            into an applied project addressing an organizational
+                            cybersecurity challenge through research, analysis,
+                            and a proposed solution.
+                        </p>
+                        <div class="course-date">PASSED: DECEMBER 21, 2026</div>
+                    </article>
+
+                </div>
+
+
+                <!-- CAPSTONE PROJECT -->
+                <div class="capstone-description">
+
+                    <p class="eyebrow">CAPSTONE PROJECT // PALS</p>
+
+                    <h3>Partnership for Asset Lifecycle and Standardization</h3>
+
+                    <p>
+                        The capstone developed a proposed operational policy
+                        framework for improving the lifecycle management and
+                        standardization of cybersecurity assessment workstations.
+                    </p>
+
+                    <p>
+                        The project addressed configuration consistency,
+                        asset accountability, access management, software
+                        maintenance, and coordination between technical
+                        stakeholders responsible for assessment environments.
+                    </p>
+
+                    <p>
+                        The proposed framework established shared responsibilities,
+                        operational procedures, and standardized practices to
+                        support more consistent workstation management.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+
+            <div class="footer-content">
+
+                <p>POWERED BY ABSTRACTBERN_</p>
+
+                <p class="copyright">
+                    &copy; 2026 Bernardo Flores | Engineering Portfolio
+                </p>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>

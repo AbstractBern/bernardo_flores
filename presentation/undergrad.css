@@ -1,0 +1,352 @@
+
+/* =========================================
+   UNDERGRADUATE PAGE STYLES
+   presentation/undergrad.css
+========================================= */
+
+/* Hero */
+
+.graduate-hero {
+    padding: 90px 8% 60px;
+}
+
+/* Academic sections */
+
+.academic-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 8%;
+}
+
+/* =========================================
+   DEGREE OVERVIEW
+========================================= */
+
+.degree-overview-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 30px;
+    margin-top: 25px;
+    transition: border-color .25s ease, transform .25s ease;
+}
+
+    .degree-overview-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-3px);
+    }
+
+    .degree-overview-card h2 {
+        color: var(--accent);
+        margin-bottom: 12px;
+    }
+
+    .degree-overview-card h3 {
+        color: var(--text);
+        margin-bottom: 10px;
+    }
+
+    .degree-overview-card p {
+        color: var(--text-muted);
+        line-height: 1.7;
+    }
+
+.degree-concentration {
+    color: var(--accent) !important;
+    font-family: Consolas, monospace;
+    letter-spacing: .5px;
+}
+
+/* =========================================
+   ACADEMIC PROGRESS
+========================================= */
+
+.progress-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.progress-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 25px;
+    text-align: center;
+    transition: transform .25s ease, border-color .25s ease;
+}
+
+    .progress-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+    }
+
+    .progress-card h3 {
+        color: var(--accent);
+        font-family: Consolas, monospace;
+        font-size: 38px;
+        margin: 0 0 10px;
+    }
+
+    .progress-card p {
+        color: var(--text-muted);
+        font-family: Consolas, monospace;
+        font-size: 10px;
+        letter-spacing: 1px;
+        margin: 0;
+    }
+
+/* =========================================
+   COURSEWORK TIMELINE
+========================================= */
+
+.coursework-section {
+    position: relative;
+}
+
+.academic-year {
+    position: relative;
+    margin: 65px 0;
+    padding-left: 25px;
+    border-left: 2px solid var(--border);
+}
+
+/* Academic year heading */
+
+.year-heading {
+    position: relative;
+    margin-bottom: 30px;
+    padding: 20px 25px;
+    background: linear-gradient( 90deg, rgba(0, 255, 102, .10), transparent );
+    border-bottom: 1px solid var(--border);
+}
+
+    .year-heading::before {
+        content: "";
+        position: absolute;
+        left: -32px;
+        top: 28px;
+        width: 12px;
+        height: 12px;
+        background: var(--accent);
+        border-radius: 50%;
+        box-shadow: 0 0 12px var(--accent);
+    }
+
+    .year-heading h2 {
+        color: var(--accent);
+        font-family: Consolas, monospace;
+        font-size: 32px;
+        margin: 0 0 8px;
+    }
+
+    .year-heading p {
+        color: var(--text-muted);
+        font-family: Consolas, monospace;
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin: 0;
+    }
+
+/* Semester headings */
+
+.semester-group {
+    margin: 35px 0 45px;
+}
+
+    .semester-group > h3 {
+        color: var(--text);
+        font-family: Consolas, monospace;
+        font-size: 17px;
+        margin-bottom: 20px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border);
+    }
+
+        .semester-group > h3 span {
+            color: var(--accent);
+            font-size: 10px;
+            letter-spacing: 1px;
+            margin-left: 8px;
+        }
+
+/* =========================================
+   COURSE CARDS
+========================================= */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.course-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 190px;
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+    .course-card::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 3px;
+        height: 100%;
+        background: var(--accent);
+        opacity: 0;
+        transition: opacity .25s ease;
+    }
+
+    .course-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+        box-shadow: 0 0 18px var(--glow);
+    }
+
+        .course-card:hover::before {
+            opacity: 1;
+        }
+
+.course-category {
+    color: var(--accent);
+    font-family: Consolas, monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.course-card h4 {
+    color: var(--text);
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.course-card p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 700px) {
+
+    .progress-grid,
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .academic-year {
+        padding-left: 15px;
+    }
+
+    .year-heading h2 {
+        font-size: 26px;
+    }
+
+    .course-card {
+        min-height: auto;
+    }
+
+    .graduate-hero {
+        padding-top: 60px;
+    }
+}
+
+/* =========================================
+   DEGREE OVERVIEW
+========================================= */
+
+.degree-overview-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 30px;
+    margin-top: 25px;
+    transition: border-color .25s ease, transform .25s ease;
+}
+
+    .degree-overview-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-3px);
+    }
+
+    .degree-overview-card h2 {
+        color: var(--accent);
+        margin-bottom: 12px;
+    }
+
+    .degree-overview-card h3 {
+        color: var(--text);
+        margin-bottom: 10px;
+    }
+
+    .degree-overview-card p {
+        color: var(--text-muted);
+        line-height: 1.7;
+    }
+
+.degree-concentration {
+    color: var(--accent) !important;
+    font-family: Consolas, monospace;
+    letter-spacing: .5px;
+}
+
+
+/* =========================================
+   ACADEMIC PROGRESS
+========================================= */
+
+.progress-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.progress-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 25px;
+    text-align: center;
+    transition: transform .25s ease, border-color .25s ease;
+}
+
+    .progress-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+    }
+
+    .progress-card h3 {
+        color: var(--accent);
+        font-family: Consolas, monospace;
+        font-size: 38px;
+        margin: 0 0 10px;
+    }
+
+    .progress-card p {
+        color: var(--text-muted);
+        font-family: Consolas, monospace;
+        font-size: 10px;
+        letter-spacing: 1px;
+        margin: 0;
+    }
+
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 700px) {
+    .progress-grid {
+        grid-template-columns: 1fr;
+    }
+}
